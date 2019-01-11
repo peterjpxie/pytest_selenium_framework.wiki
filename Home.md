@@ -5,3 +5,5 @@ A Python pytest + selenium test framework example, which demonstrates the follow
 * Page object model
 * A few tricks
   * Take screenshots on exception, e.g., cannot find an element.
+  * Implicit wait and explicit wait for loading pages or elements.
+
