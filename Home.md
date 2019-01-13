@@ -1,6 +1,5 @@
 A Python pytest + selenium test framework example, which demonstrates the following:
-* pytest test framework using test functions and classes.
-* Selenium webdriver tests
+* pytest + selenium test framework using test functions and classes.
 * How to test a list of browsers for the same function (not copy & paste function/class)
 * Page object model
 * A few tricks
