@@ -4,6 +4,7 @@ A Python pytest + selenium test framework example, which demonstrates the follow
 * Page object model
 * Take screenshots on exception, e.g., cannot find an element.
 * Implicit wait and explicit wait for loading pages or elements.
+* HTML reports
 
 # Set up
 1. Install Python3
@@ -13,6 +14,7 @@ A Python pytest + selenium test framework example, which demonstrates the follow
 
 `pip3 install -U selenium`
 
+`pip3 install -U pytest-html`
 
 # Run
 Download the code, and run 'pytest' in the same folder.
@@ -22,3 +24,7 @@ Download the code, and run 'pytest' in the same folder.
 Run with verbose details:
 
 `pytest -v` 
+
+Run with HTML report:
+
+`pytest -v --html=report.html --self-contained-html` 
