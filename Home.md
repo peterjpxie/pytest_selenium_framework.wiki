@@ -1,4 +1,4 @@
-A Python pytest + selenium test framework example, which demonstrates the following:
+A homemade Python pytest + selenium test framework example, which demonstrates the following:
 * pytest + selenium test framework using test functions and classes.
 * How to test a list of browsers for the same function (not copy & paste function/class)
 * Page object model
@@ -28,3 +28,6 @@ Run with verbose details:
 Run with HTML report:
 
 `pytest -v --html=report.html --self-contained-html` 
+
+# Limitation
+It does not show embedded screenshots in HTML reports, which can be resolved by using [pytest-selenium plugin](https://pytest-selenium.readthedocs.io/en/latest/) and you can find an equivalent example in another repository [here]().
