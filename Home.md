@@ -8,13 +8,9 @@ A homemade Python pytest + selenium test framework example, which demonstrates t
 
 # Set up
 1. Install Python3
-2. Install required packages by pip3
+2. Install required packages by pip (pip3 in Linux)
 
-`pip3 install -U pytest`
-
-`pip3 install -U selenium`
-
-`pip3 install -U pytest-html`
+`pip install -U pytest selenium pytest-html`
 
 # Run
 Download the code, and run 'pytest' in the same folder.
