@@ -16,6 +16,10 @@ or
 
 `pip install -r requirements.txt`
 
+3. Download WebDriver executables
+
+Download WebDriver executables for your respective browsers under test, e.g. [chromedriver](https://chromedriver.chromium.org/downloads) and [Edge WebDriver](https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/), to a path (e.g. d:/webdriver/) and add this path to system path so that the WebDriver executables can be called anywhere.  
+
 # Run
 Download the code, and run 'pytest' in the same folder.
 
