@@ -25,13 +25,11 @@ Download the code, and run 'pytest' in the same folder.
 
 `pytest`
 
-Run with verbose details:
-
-`pytest -v` 
-
 Run with HTML report:
 
 `pytest -v --html=report.html --self-contained-html` 
+
+More options are defined in pytest.ini or you can overwrite in CLI parameters.
 
 # Limitation
 It does not show embedded screenshots in HTML reports, which can be resolved by using [pytest-selenium plugin](https://pytest-selenium.readthedocs.io/en/latest/) and you can find an equivalent example in another repository [here](https://github.com/peterjpxie/pytest-selenium_plugin_examples). Also, it automatically take screenshots on assert failure. 
